@@ -8,6 +8,8 @@ Minecraft 建筑生成研究归档：从稠密体素、VQ/VAE、MaskGIT 式掩�
 
 图中是程序化数据上的 role-token 分层生成结果。它展示了这条路线的真实优点和限制：结构比旧体素路线更丰富，但复杂部件仍经常不能可靠连接到主体。
 
+[查看完整视觉时间线：64³ voxel、UNet 与 role-token 各阶段对比](docs/VISUAL_GALLERY.md)
+
 ## 结论先行
 
 这批实验最重要的结论不是“某个扩散模型成功了”，而是以下几条：
@@ -24,6 +26,7 @@ Minecraft 建筑生成研究归档：从稠密体素、VQ/VAE、MaskGIT 式掩�
 - [实验时间线与路线判定](docs/EXPERIMENT_HISTORY.md)
 - [成功、失败与可复用经验](docs/LESSONS_LEARNED.md)
 - [可复现范围与缺失资产](docs/REPRODUCIBILITY.md)
+- [实验视觉图库](docs/VISUAL_GALLERY.md)
 
 ## 主要实验路线
 
@@ -91,8 +94,8 @@ python -m cli.p5_smoke --out runs/p5_smoke.json
 
 后期 `p5hr_verified_v1` 使用自有程序化建筑和许可明确的几何，通过了规模、精确去重和近重复扫描；但对应全量数据与 checkpoint 未完整同步到当前工作区，所以没有在这里伪造一个“可一键复训”的发布包。
 
-## 使用声明
+## 许可证与使用声明
 
 这是失败中产生了可复用工具和经验的研究归档，不是生产可用的 Minecraft 建筑生成器，也不是经过人工验收的模型发布。
 
-仓库当前没有附加开源许可证。公开可见不等于自动授权复制、再许可或商用；第三方数据更不包含在任何代码授权中。
+本仓库代码及由项目自行生成的文档、图表采用 [MIT License](LICENSE)。第三方数据、Minecraft 本身、外部项目名称和未随仓库发布的训练素材仍分别属于其权利人；MIT 许可证不替这些内容授予额外权利。
