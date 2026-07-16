@@ -1,0 +1,981 @@
+{
+  "device": "cuda",
+  "mean_improvement": 0.3708702259924551,
+  "mean_scores": {
+    "damaged": 0.5582711951315775,
+    "pred": 0.9291414211240326,
+    "target": 0.927411900646901
+  },
+  "passed_smoke": true,
+  "samples": [
+    {
+      "damaged": {
+        "components": {
+          "enclosed_space_ratio": 0.0,
+          "floor_continuity": 0.9994397759103641,
+          "fragment_score": 0.993322203672788,
+          "ground_connection_rate": 0.1111111111111111,
+          "isolated_blocks_score": 0.0,
+          "largest_component_ratio": 0.993322203672788,
+          "roof_coverage": 0.007633587786259542,
+          "unsupported_score": 0.8343949044585988,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.00667779632721202,
+          "component_count": 9.0,
+          "enclosed_space_ratio": 0.0,
+          "floating_component_count": 8.0,
+          "floor_continuity": 0.9994397759103641,
+          "ground_connection_rate": 0.1111111111111111,
+          "isolated_blocks": 8.0,
+          "largest_component_ratio": 0.993322203672788,
+          "occupied": 1198.0,
+          "roof_coverage": 0.007633587786259542,
+          "unsupported_block_ratio": 0.16560509554140126,
+          "wall_continuity": 1.0
+        },
+        "score": 0.5927068543934292,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "idx": 0,
+      "improvement": 0.33423569496706784,
+      "pred": {
+        "components": {
+          "enclosed_space_ratio": 0.018248058547186093,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.8820638820638821,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.018248058547186093,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 1477.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.11793611793611794,
+          "wall_continuity": 1.0
+        },
+        "score": 0.926942549360497,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "target": {
+        "components": {
+          "enclosed_space_ratio": 0.0,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.8766666666666667,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.0,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 1456.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.12333333333333334,
+          "wall_continuity": 1.0
+        },
+        "score": 0.9252,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      }
+    },
+    {
+      "damaged": {
+        "components": {
+          "enclosed_space_ratio": 0.0,
+          "floor_continuity": 1.0,
+          "fragment_score": 0.9933444259567388,
+          "ground_connection_rate": 0.1111111111111111,
+          "isolated_blocks_score": 0.0,
+          "largest_component_ratio": 0.9933444259567388,
+          "roof_coverage": 0.003787878787878788,
+          "unsupported_score": 0.8361522198731501,
+          "wall_continuity": 0.9911504424778761
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0066555740432612314,
+          "component_count": 9.0,
+          "enclosed_space_ratio": 0.0,
+          "floating_component_count": 8.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 0.1111111111111111,
+          "isolated_blocks": 8.0,
+          "largest_component_ratio": 0.9933444259567388,
+          "occupied": 1202.0,
+          "roof_coverage": 0.003787878787878788,
+          "unsupported_block_ratio": 0.1638477801268499,
+          "wall_continuity": 0.9911504424778761
+        },
+        "score": 0.5914668604996193,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "idx": 1,
+      "improvement": 0.33530457922793777,
+      "pred": {
+        "components": {
+          "enclosed_space_ratio": 0.01840373186785098,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.8805601317957167,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.01840373186785098,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 1470.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.11943986820428336,
+          "wall_continuity": 1.0
+        },
+        "score": 0.926771439727557,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "target": {
+        "components": {
+          "enclosed_space_ratio": 0.0,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.8766666666666667,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.0,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 1456.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.12333333333333334,
+          "wall_continuity": 1.0
+        },
+        "score": 0.9252,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      }
+    },
+    {
+      "damaged": {
+        "components": {
+          "enclosed_space_ratio": 0.0,
+          "floor_continuity": 1.0,
+          "fragment_score": 0.9960861056751468,
+          "ground_connection_rate": 0.1111111111111111,
+          "isolated_blocks_score": 0.0,
+          "largest_component_ratio": 0.9960861056751468,
+          "roof_coverage": 0.004901960784313725,
+          "unsupported_score": 0.8357664233576643,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.003913894324853229,
+          "component_count": 9.0,
+          "enclosed_space_ratio": 0.0,
+          "floating_component_count": 8.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 0.1111111111111111,
+          "isolated_blocks": 8.0,
+          "largest_component_ratio": 0.9960861056751468,
+          "occupied": 2044.0,
+          "roof_coverage": 0.004901960784313725,
+          "unsupported_block_ratio": 0.16423357664233576,
+          "wall_continuity": 1.0
+        },
+        "score": 0.5932742047924059,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "idx": 2,
+      "improvement": 0.33481042413607354,
+      "pred": {
+        "components": {
+          "enclosed_space_ratio": 0.05068303306275985,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.8753637245392822,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.05068303306275985,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 2462.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.12463627546071775,
+          "wall_continuity": 1.0
+        },
+        "score": 0.9280846289284794,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "target": {
+        "components": {
+          "enclosed_space_ratio": 0.0,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.873046875,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.0,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 2448.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.126953125,
+          "wall_continuity": 1.0
+        },
+        "score": 0.924765625,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      }
+    },
+    {
+      "damaged": {
+        "components": {
+          "enclosed_space_ratio": 0.00814560264732086,
+          "floor_continuity": 0.9964611267175371,
+          "fragment_score": 0.9940298507462687,
+          "ground_connection_rate": 0.1111111111111111,
+          "isolated_blocks_score": 0.0,
+          "largest_component_ratio": 0.9940298507462687,
+          "roof_coverage": 0.006578947368421052,
+          "unsupported_score": 0.8812709030100334,
+          "wall_continuity": 0.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.005970149253731343,
+          "component_count": 9.0,
+          "enclosed_space_ratio": 0.00814560264732086,
+          "floating_component_count": 8.0,
+          "floor_continuity": 0.9964611267175371,
+          "ground_connection_rate": 0.1111111111111111,
+          "isolated_blocks": 8.0,
+          "largest_component_ratio": 0.9940298507462687,
+          "occupied": 1340.0,
+          "roof_coverage": 0.006578947368421052,
+          "unsupported_block_ratio": 0.11872909698996656,
+          "wall_continuity": 0.0
+        },
+        "score": 0.47850655092279604,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "idx": 3,
+      "improvement": 0.45108145080988227,
+      "pred": {
+        "components": {
+          "enclosed_space_ratio": 0.016312170158324004,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.9050772626931567,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.016312170158324004,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 1503.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.09492273730684327,
+          "wall_continuity": 1.0
+        },
+        "score": 0.9295880017326783,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "target": {
+        "components": {
+          "enclosed_space_ratio": 0.008184143222506393,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.9017857142857143,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.008184143222506393,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 1488.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.09821428571428571,
+          "wall_continuity": 1.0
+        },
+        "score": 0.9287053343076361,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      }
+    },
+    {
+      "damaged": {
+        "components": {
+          "enclosed_space_ratio": 0.0,
+          "floor_continuity": 0.9979605773998297,
+          "fragment_score": 0.9943661971830986,
+          "ground_connection_rate": 0.1111111111111111,
+          "isolated_blocks_score": 0.0,
+          "largest_component_ratio": 0.9943661971830986,
+          "roof_coverage": 0.007633587786259542,
+          "unsupported_score": 0.8642611683848798,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.005633802816901409,
+          "component_count": 9.0,
+          "enclosed_space_ratio": 0.0,
+          "floating_component_count": 8.0,
+          "floor_continuity": 0.9979605773998297,
+          "ground_connection_rate": 0.1111111111111111,
+          "isolated_blocks": 8.0,
+          "largest_component_ratio": 0.9943661971830986,
+          "occupied": 1420.0,
+          "roof_coverage": 0.007633587786259542,
+          "unsupported_block_ratio": 0.13573883161512026,
+          "wall_continuity": 1.0
+        },
+        "score": 0.5963638606857933,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "idx": 4,
+      "improvement": 0.33323419337048077,
+      "pred": {
+        "components": {
+          "enclosed_space_ratio": 0.02774380431284197,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.8994452149791956,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.02774380431284197,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 1698.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.10055478502080444,
+          "wall_continuity": 1.0
+        },
+        "score": 0.929598054056274,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "target": {
+        "components": {
+          "enclosed_space_ratio": 0.0,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.8960674157303371,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.0,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 1680.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.10393258426966293,
+          "wall_continuity": 1.0
+        },
+        "score": 0.9275280898876404,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      }
+    },
+    {
+      "damaged": {
+        "components": {
+          "enclosed_space_ratio": 0.028643415992573928,
+          "floor_continuity": 0.9992505524643659,
+          "fragment_score": 0.9969278033794163,
+          "ground_connection_rate": 0.2222222222222222,
+          "isolated_blocks_score": 0.0,
+          "largest_component_ratio": 0.9969278033794163,
+          "roof_coverage": 0.003787878787878788,
+          "unsupported_score": 0.8717511717085641,
+          "wall_continuity": 0.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0030721966205837174,
+          "component_count": 9.0,
+          "enclosed_space_ratio": 0.028643415992573928,
+          "floating_component_count": 7.0,
+          "floor_continuity": 0.9992505524643659,
+          "ground_connection_rate": 0.2222222222222222,
+          "isolated_blocks": 8.0,
+          "largest_component_ratio": 0.9969278033794163,
+          "occupied": 2604.0,
+          "roof_coverage": 0.003787878787878788,
+          "unsupported_block_ratio": 0.12824882829143588,
+          "wall_continuity": 0.0
+        },
+        "score": 0.49262269679257803,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "idx": 5,
+      "improvement": 0.43767552224956957,
+      "pred": {
+        "components": {
+          "enclosed_space_ratio": 0.057815845824411134,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.8902439024390244,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.057815845824411134,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 2880.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.10975609756097561,
+          "wall_continuity": 1.0
+        },
+        "score": 0.9302982190421476,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "target": {
+        "components": {
+          "enclosed_space_ratio": 0.028892455858747994,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.8880368098159509,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.028892455858747994,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 2864.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.11196319018404909,
+          "wall_continuity": 1.0
+        },
+        "score": 0.9282979645294389,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      }
+    },
+    {
+      "damaged": {
+        "components": {
+          "enclosed_space_ratio": 0.00814560264732086,
+          "floor_continuity": 0.9979757085020242,
+          "fragment_score": 0.994776119402985,
+          "ground_connection_rate": 0.14285714285714285,
+          "isolated_blocks_score": 0.375,
+          "largest_component_ratio": 0.994776119402985,
+          "roof_coverage": 0.019867549668874173,
+          "unsupported_score": 0.8812709030100334,
+          "wall_continuity": 0.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0052238805970149255,
+          "component_count": 7.0,
+          "enclosed_space_ratio": 0.00814560264732086,
+          "floating_component_count": 6.0,
+          "floor_continuity": 0.9979757085020242,
+          "ground_connection_rate": 0.14285714285714285,
+          "isolated_blocks": 5.0,
+          "largest_component_ratio": 0.994776119402985,
+          "occupied": 1340.0,
+          "roof_coverage": 0.019867549668874173,
+          "unsupported_block_ratio": 0.11872909698996656,
+          "wall_continuity": 0.0
+        },
+        "score": 0.5217715613001246,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "idx": 6,
+      "improvement": 0.40785643246327874,
+      "pred": {
+        "components": {
+          "enclosed_space_ratio": 0.016282789507357644,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.905425219941349,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.016282789507357644,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 1508.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.09457478005865103,
+          "wall_continuity": 1.0
+        },
+        "score": 0.9296279937634033,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "target": {
+        "components": {
+          "enclosed_space_ratio": 0.008184143222506393,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.9017857142857143,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.008184143222506393,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 1488.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.09821428571428571,
+          "wall_continuity": 1.0
+        },
+        "score": 0.9287053343076361,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      }
+    },
+    {
+      "damaged": {
+        "components": {
+          "enclosed_space_ratio": 0.0,
+          "floor_continuity": 1.0,
+          "fragment_score": 0.9910313901345291,
+          "ground_connection_rate": 0.1111111111111111,
+          "isolated_blocks_score": 0.0,
+          "largest_component_ratio": 0.9910313901345291,
+          "roof_coverage": 0.006578947368421052,
+          "unsupported_score": 0.8957219251336899,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.008968609865470852,
+          "component_count": 9.0,
+          "enclosed_space_ratio": 0.0,
+          "floating_component_count": 8.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 0.1111111111111111,
+          "isolated_blocks": 8.0,
+          "largest_component_ratio": 0.9910313901345291,
+          "occupied": 892.0,
+          "roof_coverage": 0.006578947368421052,
+          "unsupported_block_ratio": 0.10427807486631016,
+          "wall_continuity": 1.0
+        },
+        "score": 0.5994569716658736,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "idx": 7,
+      "improvement": 0.33276351071535026,
+      "pred": {
+        "components": {
+          "enclosed_space_ratio": 0.011953573456128177,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.9291938997821351,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.011953573456128177,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 1062.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.07080610021786492,
+          "wall_continuity": 1.0
+        },
+        "score": 0.9322204823812239,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      },
+      "target": {
+        "components": {
+          "enclosed_space_ratio": 0.0,
+          "floor_continuity": 1.0,
+          "fragment_score": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks_score": 1.0,
+          "largest_component_ratio": 1.0,
+          "roof_coverage": 1.0,
+          "unsupported_score": 0.9241071428571429,
+          "wall_continuity": 1.0
+        },
+        "metrics": {
+          "abnormal_fragment_ratio": 0.0,
+          "component_count": 1.0,
+          "enclosed_space_ratio": 0.0,
+          "floating_component_count": 0.0,
+          "floor_continuity": 1.0,
+          "ground_connection_rate": 1.0,
+          "isolated_blocks": 0.0,
+          "largest_component_ratio": 1.0,
+          "occupied": 1040.0,
+          "roof_coverage": 1.0,
+          "unsupported_block_ratio": 0.07589285714285714,
+          "wall_continuity": 1.0
+        },
+        "score": 0.9308928571428572,
+        "weights": {
+          "enclosed_space_ratio": 0.06,
+          "floor_continuity": 0.12,
+          "fragment_score": 0.06,
+          "ground_connection_rate": 0.12,
+          "isolated_blocks_score": 0.1,
+          "largest_component_ratio": 0.18,
+          "roof_coverage": 0.12,
+          "unsupported_score": 0.12,
+          "wall_continuity": 0.12
+        }
+      }
+    }
+  ],
+  "steps": 80
+}

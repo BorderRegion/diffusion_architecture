@@ -1,0 +1,28 @@
+seed: 20260620
+stage: p6_action_transformer_smoke
+
+data:
+  tokens: manifests/p6_trajectories/p5hr_verified_v1_compressed_tokens.jsonl
+  max_length: 4096
+  batch_size: 4
+  num_workers: 0
+
+model:
+  type: action_transformer
+  d_model: 128
+  n_layers: 2
+  n_heads: 4
+  dropout: 0.1
+
+train:
+  max_steps: 50
+  learning_rate: 0.0003
+  grad_accum_steps: 1
+  amp: false
+  checkpoint_dir: checkpoints/p6_action_transformer_smoke
+
+guards:
+  readiness: reports/p6_readiness_report.json
+  release_guard: reports/p6_release_guard.json
+  length_report: reports/p6_token_length_report.json
+  require_preflight_pass: true

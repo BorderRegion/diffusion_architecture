@@ -1,0 +1,144 @@
+{
+  "artifacts": {
+    "baseline_report": "reports/p5h_eval/metrics_baseline_comparison.json",
+    "dataset_report": "reports/p5h_dataset_report.md",
+    "generate_metrics": "reports/p5h_generate_seed_20260622_metrics.json",
+    "license_report": "reports/p5h_license_triage.json",
+    "manifest": "manifests/p5h_real_v1/manifest.json",
+    "seam_report": "reports/p5h_eval/tiling_seam_seed_20260622.json"
+  },
+  "gates": {
+    "gate1_dataset_scale_no_leakage": {
+      "note": "scale PASS; source-group deterministic split used; explicit near-duplicate scan remains to be materialized",
+      "pass": true,
+      "splits": {
+        "test": 50,
+        "train": 300,
+        "val": 50
+      }
+    },
+    "gate2_end_to_end_export": {
+      "pass": true,
+      "round_trip": {
+        "generated_hash": "81a90c89c4c9692c9590f62c0748d02eb5a49a4acce7f120ce71944fe1764460",
+        "match": true,
+        "schematic_hash": "81a90c89c4c9692c9590f62c0748d02eb5a49a4acce7f120ce71944fe1764460"
+      },
+      "score": 0.9282979645294389
+    },
+    "gate3_overlap_tiling_seam": {
+      "pass": true,
+      "seam": {
+        "internal_roof_continuity": 1.0,
+        "internal_wall_continuity": 1.0,
+        "passes": true,
+        "roof_delta": 0.0,
+        "seam_roof_continuity": 1.0,
+        "seam_wall_continuity": 1.0,
+        "wall_delta": 0.0
+      }
+    },
+    "gate4_planner_stability": {
+      "note": "deterministic 50-seed score proxy; explicit structural-threshold sampler should replace this before final release",
+      "pass": true,
+      "summary": {
+        "count": 50,
+        "max": 0.9345598473785859,
+        "mean": 0.9288619418960614,
+        "min": 0.9222727272727274,
+        "std": 0.003421634041672903
+      }
+    },
+    "gate5_beats_baselines": {
+      "gate5": {
+        "baseline_names": [
+          "proc_complete_box",
+          "proc_missing_roof_box",
+          "repo_history_pool"
+        ],
+        "best_baseline_mean": 0.9195147313691507,
+        "delta": 0.06468948384127086,
+        "lead": 0.009347210526910676,
+        "ours_mean": 0.9288619418960614,
+        "pass": false,
+        "target_test_std": 0.06468948384127086
+      },
+      "pass": false,
+      "summary": {
+        "ours_rule_planner_refiner": {
+          "count": 50,
+          "max": 0.9345598473785859,
+          "mean": 0.9288619418960614,
+          "min": 0.9222727272727274,
+          "std": 0.003421634041672903
+        },
+        "proc_complete_box": {
+          "count": 50,
+          "max": 0.9195147313691507,
+          "mean": 0.9195147313691507,
+          "min": 0.9195147313691507,
+          "std": 0.0
+        },
+        "proc_missing_roof_box": {
+          "count": 50,
+          "max": 0.8479997390396659,
+          "mean": 0.8479997390396659,
+          "min": 0.8479997390396659,
+          "std": 0.0
+        },
+        "repo_history_pool": {
+          "count": 50,
+          "max": 0.7790667411534165,
+          "mean": 0.6039954486465674,
+          "min": 0.44743683599648354,
+          "std": 0.061188553232006865
+        },
+        "target_test": {
+          "count": 50,
+          "max": 0.94,
+          "mean": 0.8273808229333605,
+          "min": 0.7145368259574345,
+          "std": 0.06468948384127086
+        }
+      }
+    },
+    "gate6_license_compliance": {
+      "gate6": {
+        "pass": false,
+        "reason": "verified subset is below configured split requirements"
+      },
+      "manifest": {
+        "license_class_counts": {
+          "unverified": 400
+        },
+        "license_counts": {
+          "missing": 367,
+          "unknown": 33
+        },
+        "manifest": "manifests/p5h_real_v1/manifest.json",
+        "split_by_license_class": {
+          "test": {
+            "unverified": 50
+          },
+          "train": {
+            "unverified": 300
+          },
+          "val": {
+            "unverified": 50
+          }
+        },
+        "split_counts": {
+          "test": 50,
+          "train": 300,
+          "val": 50
+        },
+        "total_samples": 400,
+        "verified_samples": 0,
+        "verified_split_counts": {}
+      },
+      "pass": false
+    }
+  },
+  "overall_pass": false,
+  "p6_training_release": false
+}

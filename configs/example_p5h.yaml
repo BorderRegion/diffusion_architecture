@@ -1,0 +1,37 @@
+# P5-H default gate configuration.
+dataset: /home/ubuntu/mc_build_data/exports/patch64_native_minecraft_hq_clean_shift_aug30k_occ_geomfilter_20260530_v1
+version: p5h_real_v1
+seed: 20260622
+selection_limit: 2400
+target:
+  train: 300
+  val: 50
+  test: 50
+split:
+  train_ratio: 0.75
+  val_ratio: 0.125
+filter:
+  min_structure_score: 0.70
+  allow_unverified_license: false
+  verified_only: true
+license:
+  dataset_split: verified_only
+  formal_training_default: verified_only
+  allow_license_conditional_experiments: true
+stability:
+  seeds: 32
+  pass_ratio: 0.80
+  min_ground_connection: 0.95
+  min_wall_continuity: 0.75
+  min_floor_continuity: 0.75
+  min_roof_coverage: 0.65
+seam:
+  epsilon: 0.05
+generation:
+  out: reports/p5h_generate
+  planner_size: 16
+  planner_margin: 4
+  floors: 2
+  floor_height: 4
+  refiner_scale: 2
+  block_state: minecraft:stone_bricks

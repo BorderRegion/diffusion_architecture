@@ -1,0 +1,58 @@
+{
+  "classification_rules": [
+    "verified: explicit non-empty license string present in source metadata",
+    "unverified: missing/unknown/null license metadata",
+    "excluded: explicit incompatible marker such as all-rights-reserved, non-commercial, no-derivatives, or proprietary"
+  ],
+  "gate6": {
+    "pass": false,
+    "reason": "verified subset is below configured split requirements"
+  },
+  "ledger": {
+    "class_counts": {
+      "unverified": 772,
+      "verified": 2
+    },
+    "license_counts": {
+      "MIT": 2,
+      "missing": 768,
+      "unknown": 4
+    },
+    "path": "reports/license_ledger.csv",
+    "rows": 774
+  },
+  "manifest": {
+    "license_class_counts": {
+      "unverified": 400
+    },
+    "license_counts": {
+      "missing": 367,
+      "unknown": 33
+    },
+    "manifest": "manifests/p5h_real_v1/manifest.json",
+    "split_by_license_class": {
+      "test": {
+        "unverified": 50
+      },
+      "train": {
+        "unverified": 300
+      },
+      "val": {
+        "unverified": 50
+      }
+    },
+    "split_counts": {
+      "test": 50,
+      "train": 300,
+      "val": 50
+    },
+    "total_samples": 400,
+    "verified_samples": 0,
+    "verified_split_counts": {}
+  },
+  "required": {
+    "test": 50,
+    "train": 300,
+    "val": 50
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "created_at_cst": "2026-05-30 20:45",
+  "status": "frozen_for_first_two_stage_training",
+  "remote": {
+    "data_root": "/home/ubuntu/mc_build_data",
+    "repo": "/home/ubuntu/litai"
+  },
+  "quality_policy": {
+    "do_not_mix_as_single_dataset": true,
+    "reason": "CityJSON is occupancy-only real-world structure data; native Minecraft exports carry block/material semantics.",
+    "primary_metric_rule": "Evaluate on unaugmented native Minecraft validation/test splits, not augmented train-pool metrics alone."
+  },
+  "pools": [
+    {
+      "name": "cityjson_3dbag_19_batch_geomfilter",
+      "role": "primary_structure_pretrain",
+      "patch_export_dir": "/home/ubuntu/mc_build_data/exports/patch64_3dbag_cityjson_19_batch_merged_20260530_geomfilter_v1",
+      "factorized_dir": "/home/ubuntu/mc_build_data/factorized/patch64_3dbag_cityjson_19_batch_geomfilter_f2f4f8_20260530_occmat512",
+      "patches": 112487,
+      "splits": {
+        "train": 101121,
+        "val": 5733,
+        "test": 5633
+      },
+      "validation_status": "passed",
+      "duplicate_occupancy_hashes": 0,
+      "duplicate_block_hashes": 0,
+      "labels": [
+        "building",
+        "cityjson_voxelized",
+        "occupancy_only"
+      ],
+      "quality_note": "Suitable for occupancy/structure pretraining: real building shells, roof massing, footprints, and volume priors. Not Minecraft style or material data."
+    },
+    {
+      "name": "cityjson_structure_aug40k",
+      "role": "optional_structure_pretrain_ablation",
+      "patch_export_dir": "/home/ubuntu/mc_build_data/exports/patch64_3dbag_cityjson_four_batch_structure_aug40k_20260530_v1",
+      "factorized_dir": "/home/ubuntu/mc_build_data/factorized/patch64_3dbag_cityjson_four_batch_structure_aug40k_f2f4f8_20260530_occmat512",
+      "patches": 40000,
+      "splits": {
+        "train": 37019,
+        "val": 2618,
+        "test": 363
+      },
+      "validation_status": "passed",
+      "duplicate_occupancy_hashes": 0,
+      "duplicate_block_hashes": 0,
+      "labels": [
+        "structure_augmented",
+        "synthetic_geometry",
+        "occupancy_only"
+      ],
+      "quality_note": "Optional distribution widener for floating/elevated/platform-like structure priors; not independent native Minecraft data."
+    },
+    {
+      "name": "native_minecraft_hq_clean_shift_aug30k_occ_geomfilter",
+      "role": "primary_native_minecraft_finetune",
+      "patch_export_dir": "/home/ubuntu/mc_build_data/exports/patch64_native_minecraft_hq_clean_shift_aug30k_occ_geomfilter_20260530_v1",
+      "factorized_dir": "/home/ubuntu/mc_build_data/factorized/patch64_native_minecraft_hq_clean_shift_aug30k_occ_geomfilter_f2f4f8_20260530_occmat512",
+      "patches": 30000,
+      "splits": {
+        "train": 29575,
+        "val": 248,
+        "test": 177
+      },
+      "selected_input_patches": 11660,
+      "underlying_source_ids": 1615,
+      "validation_status": "passed",
+      "duplicate_occupancy_hashes": 0,
+      "duplicate_block_hashes": 0,
+      "palette_size": 11897,
+      "quality_note": "Practical native fine-tune train pool. It is augmented from 11,660 stricter native patches, so it should not be reported as 30k independent Minecraft builds."
+    }
+  ],
+  "recommended_recipe": [
+    {
+      "stage": "structure_pretrain",
+      "pool": "cityjson_3dbag_19_batch_geomfilter",
+      "objective": "occupancy_structure",
+      "notes": "Use CityJSON for shape priors only."
+    },
+    {
+      "stage": "optional_structure_ablation",
+      "pool": "cityjson_structure_aug40k",
+      "objective": "occupancy_structure",
+      "notes": "Run as an ablation or mixed low-weight auxiliary pool; do not use for material/style learning."
+    },
+    {
+      "stage": "native_finetune",
+      "pool": "native_minecraft_hq_clean_shift_aug30k_occ_geomfilter",
+      "objective": "occupancy_plus_material",
+      "notes": "Train on augmented train split, but keep validation/test interpretation tied to the unaugmented source basis."
+    }
+  ],
+  "local_evidence": {
+    "cityjson_preview": "remote_artifacts/dataset_hunt_20260529_latest/3dbag_cityjson_19_batch_merged_20260530/patch_contact_sheet.png",
+    "cityjson_summary": "remote_artifacts/dataset_hunt_20260529_latest/3dbag_cityjson_19_batch_merged_20260530/filtered_summary.json",
+    "native_preview": "remote_artifacts/dataset_hunt_20260529_latest/native_minecraft_hq_clean_shift_aug30k_occ_geomfilter_20260530/contact_sheet.png",
+    "native_summary": "remote_artifacts/dataset_hunt_20260529_latest/native_minecraft_hq_clean_shift_aug30k_occ_geomfilter_20260530/aug_summary.json"
+  },
+  "disk_note": {
+    "remote_root_df_2026_05_30_20_35_cst": "251G total, 215G used, 36G available, 86%",
+    "cleanup_before_next_large_acquisition": "Prefer removing or offloading superseded Kaggle/Text2MC raw/intermediate data before any new large download."
+  }
+}

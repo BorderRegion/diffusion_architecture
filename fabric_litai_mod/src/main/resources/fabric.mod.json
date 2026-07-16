@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "litai_generator",
+  "version": "${version}",
+  "name": "LitAI Generator",
+  "description": "Server-side command bridge for model-generated Minecraft structures.",
+  "authors": [
+    "borderregion"
+  ],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "com.borderregion.litai.LitaiGeneratorMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "1.21",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}

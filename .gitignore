@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build output
+build/
+dist/
+*.egg-info/
+
+# Checkpoints, datasets, archives, and generated binary artifacts
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.schem
+*.schematic
+*.litematic
+*.tar
+*.tar.gz
+*.sha256
+*.tgz
+*.zip
+*.gz
+checkpoints/
+manifests/
+remote_artifacts/
+migration_handoff_20260603/
+p5hr_vote_packets/
+litai_service/pools/
+
+# Generated reports and previews
+*.png
+*.jpg
+*.jpeg
+!docs/images/
+!docs/images/*.png
+reports/audit/visualizations/
+reports/audit_p1_images/
+reports/audit_p1_run1/
+reports/p5h_eval/
+reports/p5h_eval_local_smoke/
+reports/p5h_generate_local_smoke/
+reports/p5h_generate_local_t3_check/
+
+# Scratch outputs
+tmp_*
+runs/
+
+# Internal, very long chronological logs superseded by curated docs
+CURRENT_PROGRESS_2026-05-27.md
+CURRENT_OPTIMIZATION_STATUS_2026-05-31.md
+docs/CODEX_TASK_ASSIGNMENT.md
+reports/PROGRESS.md
+GITHUB_MINECRAFT_STRUCTURE_CANDIDATES_2026-05-29.json

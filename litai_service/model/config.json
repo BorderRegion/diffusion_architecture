@@ -1,0 +1,230 @@
+{
+  "args": {
+    "amp": true,
+    "batch_size": 8,
+    "bitcount_loss_weight": 0.35,
+    "bitcount_nonzero_loss_weight": 2.0,
+    "cache_shards": 8,
+    "condition_dropout": 0.15,
+    "condition_mode": "structure_continuous",
+    "d_model": 256,
+    "dropout": 0.1,
+    "factor": 2,
+    "factorized_dir": "/root/autodl-tmp/mc_build_data/v100/patch64_hq_nowarn_aug10k_v1_occmat512",
+    "ff_mult": 4,
+    "full_mask_prob": 0.25,
+    "grad_clip": 1.0,
+    "heads": 8,
+    "label_smoothing": 0.0,
+    "layers": 6,
+    "layout_mode": "edge_bitcount",
+    "log_every": 25,
+    "lr": 8e-05,
+    "mask_max_ratio": 1.0,
+    "mask_min_ratio": 0.1,
+    "nonzero_loss_weight": 16.0,
+    "nonzero_mask_multiplier": 4.0,
+    "output_dir": "/root/autodl-tmp/mc_build_data/v100/patch64_hq_nowarn_f2_layout_edgebit_structure_continuous_prior_v1",
+    "resume": "/root/autodl-tmp/mc_build_data/v100/patch64_hq_nowarn_f2_layout_edge_bitcount_maskgit_prior_oracle_v1/checkpoint_best_nll.pt",
+    "resume_compatible_model_only": true,
+    "resume_model_only": false,
+    "save_every": 600,
+    "seed": 8077,
+    "steps": 1200,
+    "token_block": 2,
+    "train_limit": 0,
+    "val_batches": 12,
+    "val_every": 200,
+    "val_limit": 0,
+    "val_mask_ratio": 1.0,
+    "weight_decay": 0.01,
+    "workers": 8
+  },
+  "condition_dropout": 0.15,
+  "condition_mode": "structure_continuous",
+  "condition_names": [
+    "fill",
+    "crop",
+    "footprint",
+    "height"
+  ],
+  "condition_sizes": [
+    7,
+    6,
+    5,
+    5
+  ],
+  "condition_specs": [
+    {
+      "name": "fill",
+      "values": [
+        "lt_0.5pct",
+        "0.5_2pct",
+        "2_5pct",
+        "5_10pct",
+        "10_20pct",
+        "20_50pct",
+        "ge_50pct"
+      ]
+    },
+    {
+      "name": "crop",
+      "values": [
+        "whole_padded",
+        "bbox_center",
+        "sampled_1",
+        "sampled_2",
+        "sampled_3",
+        "other"
+      ]
+    },
+    {
+      "name": "footprint",
+      "values": [
+        "tiny",
+        "small",
+        "medium",
+        "large",
+        "unknown"
+      ]
+    },
+    {
+      "name": "height",
+      "values": [
+        "low",
+        "mid",
+        "tall",
+        "tower",
+        "unknown"
+      ]
+    }
+  ],
+  "continuous_condition_names": [
+    "fill_ratio",
+    "component_count",
+    "largest_component_ratio",
+    "bbox_fill_ratio",
+    "height_envelope_void_ratio",
+    "surface_ratio",
+    "interior_ratio"
+  ],
+  "continuous_condition_size": 7,
+  "cuda_name": "Tesla V100S-PCIE-32GB",
+  "device": "cuda",
+  "factor": 2,
+  "grid_size": 32,
+  "layout_mode": "edge_bitcount",
+  "layout_names": [
+    "footprint",
+    "height",
+    "height_relation",
+    "footprint_edge",
+    "distance_to_edge",
+    "token_bitcount"
+  ],
+  "layout_sizes": [
+    2,
+    17,
+    4,
+    2,
+    17,
+    9
+  ],
+  "macro_size": 16,
+  "mask_token": 256,
+  "model_kind": "layout_masked_token_transformer_prior",
+  "model_parameters": 5941262,
+  "null_condition": true,
+  "patch_size": 64,
+  "resume": {
+    "checkpoint_step": 1200,
+    "compatible_info": {
+      "loaded_keys": 88,
+      "missing_key_count": 4,
+      "missing_keys": [
+        "condition_value_proj.0.weight",
+        "condition_value_proj.0.bias",
+        "condition_value_proj.1.weight",
+        "condition_value_proj.1.bias"
+      ],
+      "skipped_key_count": 0,
+      "skipped_keys": [],
+      "unexpected_key_count": 0,
+      "unexpected_keys": []
+    },
+    "compatible_model_only": true,
+    "model_only": false,
+    "path": "/root/autodl-tmp/mc_build_data/v100/patch64_hq_nowarn_f2_layout_edge_bitcount_maskgit_prior_oracle_v1/checkpoint_best_nll.pt"
+  },
+  "seq_len": 4096,
+  "token_block": 2,
+  "train_condition_counts": {
+    "crop": {
+      "bbox_center": 216,
+      "other": 0,
+      "sampled_1": 0,
+      "sampled_2": 0,
+      "sampled_3": 0,
+      "whole_padded": 8200
+    },
+    "fill": {
+      "0.5_2pct": 3424,
+      "10_20pct": 96,
+      "20_50pct": 8,
+      "2_5pct": 1104,
+      "5_10pct": 400,
+      "ge_50pct": 0,
+      "lt_0.5pct": 3384
+    },
+    "footprint": {
+      "large": 88,
+      "medium": 2856,
+      "small": 4624,
+      "tiny": 848,
+      "unknown": 0
+    },
+    "height": {
+      "low": 64,
+      "mid": 3528,
+      "tall": 4120,
+      "tower": 704,
+      "unknown": 0
+    }
+  },
+  "train_size": 8416,
+  "val_condition_counts": {
+    "crop": {
+      "bbox_center": 1,
+      "other": 0,
+      "sampled_1": 0,
+      "sampled_2": 0,
+      "sampled_3": 0,
+      "whole_padded": 71
+    },
+    "fill": {
+      "0.5_2pct": 34,
+      "10_20pct": 3,
+      "20_50pct": 0,
+      "2_5pct": 7,
+      "5_10pct": 3,
+      "ge_50pct": 0,
+      "lt_0.5pct": 25
+    },
+    "footprint": {
+      "large": 0,
+      "medium": 24,
+      "small": 40,
+      "tiny": 8,
+      "unknown": 0
+    },
+    "height": {
+      "low": 0,
+      "mid": 32,
+      "tall": 30,
+      "tower": 10,
+      "unknown": 0
+    }
+  },
+  "val_size": 72,
+  "vocab_size": 256
+}

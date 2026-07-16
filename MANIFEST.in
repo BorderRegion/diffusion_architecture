@@ -1,0 +1,16 @@
+prune checkpoints
+prune manifests
+prune migration_handoff_20260603
+prune p5hr_vote_packets
+prune remote_artifacts
+prune runs
+prune tmp_creative_global_smoke
+prune tmp_creative_global_smoke2
+prune tmp_rebuild_semantic_manifest_smoke_20260531
+prune tmp_role_sharded_roles
+prune tmp_role_sharded_source
+prune tmp_role_smoke
+
+global-exclude __pycache__ *.py[cod]
+global-exclude *.ckpt *.gz *.h5 *.hdf5 *.litematic *.npy *.npz
+global-exclude *.pt *.pth *.schem *.schematic *.tar *.tgz *.zip

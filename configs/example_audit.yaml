@@ -1,0 +1,15 @@
+# Example values for the P1 audit CLI.
+# The current implementation uses argparse; this file records reproducible defaults.
+dataset: /home/ubuntu/mc_build_data/exports/patch64_native_minecraft_hq_clean_shift_aug30k_occ_geomfilter_20260530_v1
+out: reports/audit
+samples: 100
+seed: 20260620
+thresholds:
+  min_non_air: 256
+  min_lcc_ratio: 0.98
+  max_isolated_blocks: 0
+  max_unsupported_ratio: 0.35
+  max_terrain_ratio: 0.18
+  max_vegetation_ratio: 0.08
+  min_roof_coverage: 0.10
+  min_height: 5

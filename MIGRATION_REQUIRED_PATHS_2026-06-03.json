@@ -1,0 +1,88 @@
+{
+  "date": "2026-06-03",
+  "current_main_route": "role-token hierarchical Transformer / MaskGIT-like coarse-to-fine",
+  "status": {
+    "old_host": "shut_down_or_unreachable",
+    "training": "paused",
+    "do_not_continue": [
+      "UNet/refiner-only optimization",
+      "anchor-loss-only refiner fine-tuning",
+      "hard largest-support-only coarse sampling grids"
+    ],
+    "next_action": "migrate files, verify checkpoints/data, finish or rerun V1.3 sweep-best selected render"
+  },
+  "minimum_remote_paths_to_copy": [
+    "/root/litai",
+    "/root/autodl-tmp/mc_build_data/v100/procedural_minecraft_creative_80k_v2_role_scaffold_full_20260601",
+    "/root/autodl-tmp/mc_build_data/v100/procedural_minecraft_creative_80k_v2_role_tokens8_20260602",
+    "/root/autodl-tmp/mc_build_data/v100/procedural_minecraft_creative_80k_v2_role_tokens16_20260602",
+    "/root/autodl-tmp/mc_build_data/v100/role_token_masked_transformer_coarse8_fast_v1_20260602",
+    "/root/autodl-tmp/mc_build_data/v100/role_token_hier_refiner_8to16_fast_v1_20260602",
+    "/root/autodl-tmp/mc_build_data/v100/patch64_native_minecraft_hq_clean_shift_aug30k_occ_geomfilter_f2f4f8_20260530_occmat512/material_vocab_512.json"
+  ],
+  "useful_remote_paths_to_copy": [
+    "/root/autodl-tmp/mc_build_data/v100/role_token_hier_pipeline_8to16_fast_v1_constrained_v2_samples_20260602",
+    "/root/autodl-tmp/mc_build_data/v100/role_token_hier_pipeline_8to16_fast_v1_constrained_v2_anchorclean_samples_20260602",
+    "/root/autodl-tmp/mc_build_data/v100/role_token_hier_pipeline_8to16_fast_v1_anchorclean_global_selected_20260602",
+    "/root/autodl-tmp/mc_build_data/v100/role_token_hier_pipeline_8to16_anchorloss_v1_compare_20260602",
+    "/root/autodl-tmp/mc_build_data/v100/role_token_hier_pipeline_8to16_coarsepool_v12_20260602",
+    "/root/autodl-tmp/mc_build_data/v100/role_token_hier_pipeline_8to16_coarsepool_v13_soft_20260603",
+    "/root/autodl-tmp/mc_build_data/v100/role_token_hier_pipeline_8to16_coarsepool_v13_selector_sweep_20260603",
+    "/root/autodl-tmp/mc_build_data/v100/role_token_hier_pipeline_8to16_coarsepool_v13_sweep_best_selected_20260603"
+  ],
+  "key_scripts": [
+    "run_role_anchorloss_compare_20260602.sh",
+    "run_role_coarsepool_v12_20260602.sh",
+    "run_role_coarsepool_v13_soft_20260603.sh",
+    "run_role_v13_selector_sweep_20260603.sh",
+    "run_role_v13_sweep_best_select_20260603.sh"
+  ],
+  "key_python_modules": [
+    "mc_preprocess/export_role_token_dataset.py",
+    "mc_preprocess/train_role_token_masked_transformer.py",
+    "mc_preprocess/sample_role_token_masked_transformer.py",
+    "mc_preprocess/train_role_token_hier_refiner.py",
+    "mc_preprocess/sample_role_token_hier_pipeline.py",
+    "mc_preprocess/postprocess_role_token_anchors.py",
+    "mc_preprocess/select_creative_global_samples.py",
+    "mc_preprocess/sweep_creative_selector.py"
+  ],
+  "best_metrics": {
+    "v1_1_anchor_clean_balanced": {
+      "local_artifact": "remote_artifacts/v100/role_token_hier_pipeline_8to16_fast_v1_anchorclean_global_selected_20260602",
+      "safe_candidate_count": 365,
+      "candidate_count": 576,
+      "fill": 0.080393,
+      "largest_component_ratio": 0.977223,
+      "component_count": 4.5,
+      "accidental_hole": 0.000158,
+      "facade_hole": 0.000086,
+      "broken_surface": 0.000044,
+      "non_box": 0.453558,
+      "tower": 0.606421,
+      "role_entropy": 1.591337
+    },
+    "v1_3_sweep_strict_gate": {
+      "remote_artifact": "/root/autodl-tmp/mc_build_data/v100/role_token_hier_pipeline_8to16_coarsepool_v13_sweep_best_selected_20260603",
+      "render_fetch_status": "pending_old_host_unreachable",
+      "component_count": 3.770833,
+      "largest_component_ratio": 0.974882,
+      "non_box": 0.460542,
+      "accidental_hole": 0.000069,
+      "facade_hole": 0.0,
+      "broken_surface": 0.000018,
+      "tower": 0.517097,
+      "role_entropy": 1.564882
+    },
+    "v1_3_sweep_balanced": {
+      "component_count": 4.25,
+      "largest_component_ratio": 0.974707,
+      "non_box": 0.46804,
+      "accidental_hole": 0.0,
+      "facade_hole": 0.0,
+      "broken_surface": 0.0,
+      "tower": 0.535834,
+      "role_entropy": 1.561741
+    }
+  }
+}
